@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html>
+<head><title>{{ lesson.title }}</title></head>
+<body>
+<h1>{{ lesson.title }}</h1>
+<p>{{ lesson.video_url }}</p>
+<a href="{% url 'course_detail' course.slug %}">Back to course</a>
+</body>
+</html>
